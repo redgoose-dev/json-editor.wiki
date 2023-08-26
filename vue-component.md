@@ -220,3 +220,5 @@ function onContext(e)
 
 ### project file
 
+[vue-demo.zip](https://github.com/redgoose-dev/json-editor/files/12446924/vue-demo.zip)
+
