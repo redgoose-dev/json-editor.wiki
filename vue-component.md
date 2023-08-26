@@ -1,4 +1,4 @@
-`JSON Editor` 에디터를 vue.js 컴포넌트로 만들어서 사용할 수 있습니다.
+`JSON Editor` 에디터를 vue.js 컴포넌트로 만들어서 사용할 수 있습니다.  
 에디터를 vue 컴포넌트로 감싸서 사용하여 기능을 이용합니다.
 
 ## component source
@@ -153,9 +153,11 @@ component.change({ foo: 'bar' })
 컨텍스트 메뉴가 열리면 호출합니다.
 
 ```vue
-<JsonEditor @context="(e) => {
-	const { body, node, type, isRoot, $ } = e
-}"/>
+<JsonEditor
+  @context="(e) => {
+    const { body, node, type, isRoot, $ } = e
+  }"
+/>
 ```
 
 
