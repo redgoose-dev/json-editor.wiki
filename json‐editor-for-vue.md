@@ -42,7 +42,7 @@ function onContextEditor(e)
 function change(src)
 {
   emits('update:modelValue', src)
-  editor.replace(src, true)
+  editor.replace(src, {}, true)
 }
 
 onMounted(() => {
@@ -52,7 +52,7 @@ onMounted(() => {
   })
   $editor.value.addEventListener('update', onUpdateEditor)
   $editor.value.addEventListener('context', onContextEditor)
-  editor.replace(props.modelValue, false)
+  editor.replace(props.modelValue, {}, false)
   emits('init', editor)
 })
 
